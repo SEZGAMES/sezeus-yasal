@@ -75,7 +75,7 @@ Oyun **13 yaş ve üzeri** içindir. İlk girişte doğum yılınızı sorarız;
 
 ## 8. Güvenlik
 
-Veriler şifreli bağlantıyla (HTTPS) gönderilir; sunucu erişimi yetkiyle sınırlıdır; cihazdaki kayıt şifrelenir. Hiçbir sistem %100 güvenli değildir; bir ihlal olursa yasanın öngördüğü şekilde Kurul'a ve size bildiririz.
+Veriler şifreli bağlantıyla (HTTPS) gönderilir; sunucu erişimi yetkiyle sınırlıdır; cihazdaki oyun kaydı yalnız uygulamanın kendi depolama alanında tutulur. Hiçbir sistem %100 güvenli değildir; bir ihlal olursa yasanın öngördüğü şekilde Kurul'a ve size bildiririz.
 
 ## 9. Haklarınız
 

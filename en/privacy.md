@@ -74,7 +74,7 @@ The Game is for players **aged 13 and over**. We ask for your year of birth at f
 
 ## 8. Security
 
-Data is sent over encrypted connections (HTTPS), server access is restricted, and the local save is encrypted. No system is 100% secure; in case of a breach we will notify the authority and you as required by law.
+Data is sent over encrypted connections (HTTPS), server access is restricted, and the local save is kept only in the app's own storage area. No system is 100% secure; in case of a breach we will notify the authority and you as required by law.
 
 ## 9. Your rights
 
