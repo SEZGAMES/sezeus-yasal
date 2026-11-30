@@ -50,7 +50,7 @@ Verilerinizi satmıyoruz. Yalnız oyunu çalıştırmak için gereken hizmet sa�
 
 | Kim | Ne için | Nerede |
 |---|---|---|
-| Google LLC / Google Ireland Ltd. (Firebase Authentication, Cloud Firestore, Cloud Functions, App Check) | Hesap, bulut kayıt, sunucu işlemleri, güvenlik | Google'ın veri merkezleri (AB ve ABD dahil) |
+| Google LLC / Google Ireland Ltd. (Firebase Authentication, Cloud Firestore, Cloud Functions, App Check) | Hesap, bulut kayıt, sunucu işlemleri, güvenlik | Google'ın veri merkezleri (AB ve ABD dahil); oyun kaydı (Cloud Firestore) ABD'de |
 | Google (Google Play Games, Google Play Faturalandırma) | Giriş, satın alma | Google'ın veri merkezleri |
 | Reklam sağlayıcısı (ödüllü reklam açıldığında; ör. Google AdMob) | İsteğe bağlı ödüllü reklam | Sağlayıcının veri merkezleri |
 | Yetkili kamu kurumları | Yasal zorunluluk hâlinde | Türkiye |

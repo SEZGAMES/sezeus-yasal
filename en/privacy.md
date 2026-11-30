@@ -49,7 +49,7 @@ We do not sell your data. We share it only with providers needed to run the Game
 
 | Who | Purpose | Location |
 |---|---|---|
-| Google LLC / Google Ireland Ltd. (Firebase Authentication, Cloud Firestore, Cloud Functions, App Check) | Account, cloud save, server logic, security | Google data centres (incl. EU and US) |
+| Google LLC / Google Ireland Ltd. (Firebase Authentication, Cloud Firestore, Cloud Functions, App Check) | Account, cloud save, server logic, security | Google data centres (incl. EU and US); game save (Cloud Firestore) in the US |
 | Google (Google Play Games, Google Play Billing) | Sign-in, purchases | Google data centres |
 | Ad provider (once optional rewarded ads are enabled, e.g. Google AdMob) | Optional rewarded ads | Provider's data centres |
 | Competent authorities | When legally required | Türkiye |
