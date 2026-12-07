@@ -4,7 +4,7 @@ title: Privacy Policy · Sezeus
 
 # Privacy Policy
 
-**Sezeus: Tanrıların Uyanışı** · Effective date: 27 November 2026 · Version 1.0 (draft)
+**Sezeus: Gods at War** · Effective date: 27 November 2026 · Version 1.0 (draft)
 
 This policy explains which personal data we process when you play the mobile game Sezeus ("Game"), why, who we share it with, and your rights. Players in Türkiye should also read the [KVKK Information Notice (Turkish)](../kvkk-aydinlatma.html).
 

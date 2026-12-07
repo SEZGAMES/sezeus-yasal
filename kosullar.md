@@ -4,7 +4,7 @@ title: Kullanım Koşulları · Sezeus
 
 # Kullanım Koşulları
 
-**Sezeus: Tanrıların Uyanışı** · Yürürlük tarihi: 27 Kasım 2026 · Sürüm 1.0 (taslak)
+**Sezeus: Tanrı Savaşları** · Yürürlük tarihi: 27 Kasım 2026 · Sürüm 1.0 (taslak)
 
 Bu koşullar, SEZ Games ("biz") ile oyunu oynayan sizin aranızdaki sözleşmedir. Oyunu kullanarak bu koşulları kabul etmiş olursunuz.
 

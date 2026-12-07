@@ -4,9 +4,9 @@ title: Gizlilik Politikası · Sezeus
 
 # Gizlilik Politikası
 
-**Sezeus: Tanrıların Uyanışı** · Yürürlük tarihi: 27 Kasım 2026 · Sürüm 1.0 (taslak)
+**Sezeus: Tanrı Savaşları** · Yürürlük tarihi: 27 Kasım 2026 · Sürüm 1.0 (taslak)
 
-Bu politika, Sezeus: Tanrıların Uyanışı mobil oyununu ("Oyun") oynarken hangi kişisel verilerinizin işlendiğini, neden işlendiğini, kimlerle paylaşıldığını ve haklarınızı anlatır. Türkiye'deki oyuncular için ayrıca [KVKK Aydınlatma Metni](kvkk-aydinlatma.html) geçerlidir.
+Bu politika, Sezeus: Tanrı Savaşları mobil oyununu ("Oyun") oynarken hangi kişisel verilerinizin işlendiğini, neden işlendiğini, kimlerle paylaşıldığını ve haklarınızı anlatır. Türkiye'deki oyuncular için ayrıca [KVKK Aydınlatma Metni](kvkk-aydinlatma.html) geçerlidir.
 
 ## 1. Biz kimiz?
 

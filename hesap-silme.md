@@ -4,7 +4,7 @@ title: Hesap ve Veri Silme · Sezeus
 
 # Hesabınızı ve verilerinizi silme
 
-**Sezeus: Tanrıların Uyanışı** · Geliştirici: SEZ Games
+**Sezeus: Tanrı Savaşları** · Geliştirici: SEZ Games
 
 Oyun hesabınızı ve ona bağlı verileri iki yoldan silebilirsiniz. Uygulamayı yeniden yüklemeniz gerekmez.
 

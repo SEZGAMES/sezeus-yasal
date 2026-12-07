@@ -4,7 +4,7 @@ title: Terms of Service · Sezeus
 
 # Terms of Service
 
-**Sezeus: Tanrıların Uyanışı** · Effective date: 27 November 2026 · Version 1.0 (draft)
+**Sezeus: Gods at War** · Effective date: 27 November 2026 · Version 1.0 (draft)
 
 These terms are an agreement between you and SEZ Games ("we"). By playing the Game you accept them. If there is a conflict, the Turkish version ([Kullanım Koşulları](../kosullar.html)) prevails.
 

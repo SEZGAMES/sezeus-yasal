@@ -2,7 +2,7 @@
 title: Sezeus · Yasal Metinler
 ---
 
-# Sezeus: Tanrıların Uyanışı · Yasal Metinler
+# Sezeus: Tanrı Savaşları · Yasal Metinler
 
 Geliştirici: SEZ Games · İletişim: destek.sezgames@gmail.com
 

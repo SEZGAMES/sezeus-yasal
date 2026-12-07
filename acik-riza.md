@@ -4,7 +4,7 @@ title: Açık Rıza Metni · Sezeus
 
 # Açık Rıza Metni
 
-**Sezeus: Tanrıların Uyanışı** · Sürüm 1.0 (taslak) · 27 Kasım 2026
+**Sezeus: Tanrı Savaşları** · Sürüm 1.0 (taslak) · 27 Kasım 2026
 
 Aşağıdaki izinler **isteğe bağlıdır** ve her biri **ayrı ayrı** verilir. Hiçbirini vermeseniz de oyunu tam olarak oynayabilirsiniz. İzinler varsayılan olarak kapalıdır; oyunda Ayarlar → Gizlilik'ten istediğiniz an açıp kapatabilirsiniz. Geri alma, o tarihten sonrası için geçerlidir.
 

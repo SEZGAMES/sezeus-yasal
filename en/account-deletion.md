@@ -4,7 +4,7 @@ title: Account and Data Deletion · Sezeus
 
 # Delete your account and data
 
-**Sezeus: Tanrıların Uyanışı** · Developer: SEZ Games
+**Sezeus: Gods at War** · Developer: SEZ Games
 
 You can delete your game account and its data in two ways. You do not need to reinstall the app.
 

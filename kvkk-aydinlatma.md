@@ -4,7 +4,7 @@ title: KVKK Aydınlatma Metni · Sezeus
 
 # Kişisel Verilerin İşlenmesine İlişkin Aydınlatma Metni
 
-**Sezeus: Tanrıların Uyanışı** · 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") m.10 uyarınca · Sürüm 1.0 (taslak) · 27 Kasım 2026
+**Sezeus: Tanrı Savaşları** · 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") m.10 uyarınca · Sürüm 1.0 (taslak) · 27 Kasım 2026
 
 Bu metin bilgilendirme amaçlıdır; onay istemez. Açık rızaya dayanan işlemler için ayrı [Açık Rıza Metni](acik-riza.html) vardır.
 
